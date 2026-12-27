@@ -534,8 +534,11 @@ function createProjectCardHtml(project, category) {
 
       <div class="card-body">
         <span class="card-cat">${category.name}</span>
-        <h3 class="card-creator">${project.creator}</h3>
-        <div class="card-title">${project.title}</div>
+        <h3 class="card-title">${project.title}</h3>
+        <div class="card-creator">
+          <span class="creator-prefix">פיתוח:</span>
+          <span class="creator-text">${project.creator}</span>
+        </div>
         <p class="card-desc">${project.description}</p>
 
         <a

@@ -1169,27 +1169,42 @@ body {
 }
 
 .card-cat {
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--cyan-light);
   margin-bottom: 6px;
 }
 
-.card-creator {
-  margin: 0 0 8px;
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: 23px;
-  line-height: 1.2;
-  color: #FFFFFF;
-}
-
 .card-title {
   margin: 0 0 8px;
-  font-size: 16px;
+  font-family: var(--heading);
+  font-weight: 800;
+  font-size: 20.5px;
+  line-height: 1.28;
+  color: #FFFFFF;
+  letter-spacing: -0.2px;
+}
+
+.card-creator {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 0 12px;
+  font-family: var(--body);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #93A4D6;
+}
+
+.creator-prefix {
+  color: #7484B8;
+  font-weight: 400;
+}
+
+.creator-text {
+  color: #C3D0F5;
   font-weight: 600;
-  line-height: 1.45;
-  color: #E7EEFF;
 }
 
 .card-desc {
