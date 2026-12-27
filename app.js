@@ -408,6 +408,8 @@ function renderFanBlades(filteredCats) {
 
       btn.innerHTML = `
         <span class="blade-surface">
+          <img src="assets/fan/${cat.id}.jpg" alt="" class="blade-photo" aria-hidden="true" />
+          <span class="blade-photo-scrim" aria-hidden="true"></span>
           <span class="blade-icon" aria-hidden="true">${cat.icon}</span>
           <span class="blade-title">${cat.name}</span>
           <span class="blade-tagline">${cat.tagline}</span>
