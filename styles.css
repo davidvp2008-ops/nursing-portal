@@ -103,12 +103,20 @@ body {
   color: var(--ink);
 }
 
-.brand-emblem svg {
-  width: 44px;
-  height: 44px;
+.brand-emblem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-logo-img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
   display: block;
-  box-shadow: 0 8px 20px -8px rgba(11, 16, 48, 0.45);
   border-radius: 12px;
+  mix-blend-mode: multiply;
 }
 
 .brand-text {
@@ -1346,6 +1354,21 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 10px;
+}
+
+.footer-brand-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo-img {
+  width: 124px;
+  height: 124px;
+  object-fit: contain;
+  display: block;
+  mix-blend-mode: multiply;
 }
 
 .footer-badge {
