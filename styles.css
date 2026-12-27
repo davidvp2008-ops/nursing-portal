@@ -219,6 +219,40 @@ body {
 }
 
 /* ==========================================================================
+   Full-Width Top Nursing Team Banner
+   ========================================================================== */
+.hero-team-banner {
+  position: relative;
+  width: 100%;
+  background: var(--navy);
+  overflow: hidden;
+  line-height: 0;
+}
+
+.hero-team-img {
+  width: 100%;
+  height: clamp(230px, 39vw, 540px);
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+.hero-team-fade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(11, 16, 48, 0.08) 0%,
+      rgba(11, 16, 48, 0) 14%,
+      rgba(11, 16, 48, 0) 68%,
+      rgba(11, 16, 48, 0.52) 86%,
+      #0B1030 100%
+    );
+}
+
+/* ==========================================================================
    Midnight-Navy Atmospheric Hero + Open Fan Band
    ========================================================================== */
 .hero-fan-band {
@@ -226,7 +260,7 @@ body {
   background: var(--navy);
   color: #FFFFFF;
   overflow: hidden;
-  padding-block: 28px 34px;
+  padding-block: 18px 38px;
 }
 
 .hero-bg-photo {
