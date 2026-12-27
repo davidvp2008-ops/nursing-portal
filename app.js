@@ -53,6 +53,15 @@ const CATEGORIES = [
         description: "מרחב תומך לייעוץ שינה והדרכת הורים לתינוקות ולילדים בגיל הרך.",
         url: "https://nursing-ai-projects.vercel.app/sapir/index.html",
         keywords: ["שינה", "נומי", "הורים", "תינוקות", "ספיר"]
+      },
+      {
+        id: "ronit-anamnesis",
+        title: "טופס אנמנזה והערכה אחיות לפעוט במעון יום שיקומי",
+        creator: "רונית אפרים",
+        type: "טופס הערכה ואנמנזה",
+        description: "טופס אנמנזה והערכה מקצועית מובנה ומותאם לפעוטות במסגרת מעון יום שיקומי.",
+        url: "https://nursing-ai-projects.vercel.app/ronit/index.html",
+        keywords: ["אנמנזה", "הערכה", "פעוט", "מעון יום שיקומי", "שיקום", "ילדים", "רונית אפרים"]
       }
     ]
   },

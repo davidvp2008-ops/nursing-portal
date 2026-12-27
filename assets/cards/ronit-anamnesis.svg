@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" fill="none">
+  <defs>
+    <radialGradient id="glowA_ronit-anamnesis" cx="26%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#3E7BD6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB_ronit-anamnesis" cx="82%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#8FDFF4" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strokeG_ronit-anamnesis" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#3E7BD6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8FDFF4" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="fillG_ronit-anamnesis" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#3E7BD6" stop-opacity="0.10"/>
+    </linearGradient>
+    <filter id="soft_ronit-anamnesis" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="480" height="340" fill="url(#glowA_ronit-anamnesis)"/>
+  <rect width="480" height="340" fill="url(#glowB_ronit-anamnesis)"/>
+  <circle cx="132" cy="168" r="108" fill="#38BDF8" opacity="0.11" filter="url(#soft_ronit-anamnesis)"/>
+  <path d="M-20 278 C110 218, 250 310, 500 226" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M-20 302 C140 248, 290 326, 500 258" stroke="#3E7BD6" stroke-opacity="0.16" stroke-width="1.2"/>
+  <g stroke="url(#strokeG_ronit-anamnesis)" fill="url(#fillG_ronit-anamnesis)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Clinical anamnesis clipboard -->
+    <rect x="72" y="72" width="132" height="186" rx="18" stroke-width="2.5"/>
+    <rect x="110" y="56" width="56" height="26" rx="9" stroke-width="2.2"/>
+    <!-- Caring toddler heart badge on form -->
+    <path d="M138 148 C138 148 112 132 112 114 C112 104 120 98 128 98 C133 98 136 101 138 104 C140 101 143 98 148 98 C156 98 164 104 164 114 C164 132 138 148 138 148 Z" stroke-width="2.2"/>
+    <!-- Structured assessment lines & checkmarks -->
+    <path d="M96 176 L104 184 L118 168" stroke-width="2.4" fill="none"/>
+    <path d="M130 178 H180" stroke-width="2.1" fill="none"/>
+    <path d="M96 212 L104 220 L118 204" stroke-width="2.4" fill="none"/>
+    <path d="M130 214 H174" stroke-width="2.1" fill="none"/>
+    <!-- Gentle developmental milestone stars & supportive arc -->
+    <path d="M236 108 L242 122 L256 128 L242 134 L236 148 L230 134 L216 128 L230 122 Z" stroke-width="1.8"/>
+    <circle cx="242" cy="204" r="24" stroke-width="1.7" stroke-dasharray="5 5" fill="none"/>
+    <path d="M242 192 V216 M230 204 H254" stroke-width="2.2" fill="none"/>
+  </g>
+  <g fill="#38BDF8" opacity="0.45">
+    <circle cx="52" cy="64" r="2.2"/>
+    <circle cx="242" cy="54" r="1.8"/>
+    <circle cx="386" cy="82" r="2"/>
+    <circle cx="76" cy="272" r="1.8"/>
+    <circle cx="312" cy="288" r="2.2"/>
+  </g>
+</svg>
