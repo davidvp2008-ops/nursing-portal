@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" fill="none">
+  <defs>
+    <radialGradient id="glowA_avivit-blossom" cx="26%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB_avivit-blossom" cx="82%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strokeG_avivit-blossom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#2DD4BF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="fillG_avivit-blossom" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.10"/>
+    </linearGradient>
+    <filter id="soft_avivit-blossom" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="480" height="340" fill="url(#glowA_avivit-blossom)"/>
+  <rect width="480" height="340" fill="url(#glowB_avivit-blossom)"/>
+  <circle cx="132" cy="168" r="108" fill="#34D399" opacity="0.11" filter="url(#soft_avivit-blossom)"/>
+  <path d="M-20 278 C110 218, 250 310, 500 226" stroke="#34D399" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M-20 302 C140 248, 290 326, 500 258" stroke="#2DD4BF" stroke-opacity="0.16" stroke-width="1.2"/>
+  <g stroke="url(#strokeG_avivit-blossom)" fill="url(#fillG_avivit-blossom)" stroke-linecap="round" stroke-linejoin="round">
+    
+      <path d="M144 74 C172 110 172 150 144 178 C116 150 116 110 144 74 Z" stroke-width="2.4"/>
+      <path d="M144 178 C172 150 212 150 242 178 C212 206 172 206 144 178 Z" stroke-width="2.4"/>
+      <path d="M144 178 C116 150 76 150 46 178 C76 206 116 206 144 178 Z" stroke-width="2.4"/>
+      <path d="M144 178 C178 138 206 108 214 96 C210 136 184 166 144 178 Z" stroke-width="2"/>
+      <path d="M144 178 C110 138 82 108 74 96 C78 136 104 166 144 178 Z" stroke-width="2"/>
+      <path d="M144 178 V264" stroke-width="2.6" fill="none"/>
+      <path d="M144 234 C166 218 188 218 204 230 C186 246 164 246 144 234 Z" stroke-width="2"/>
+      <circle cx="144" cy="178" r="14" stroke-width="2.2"/>
+    
+  </g>
+  <g fill="#34D399" opacity="0.45">
+    <circle cx="52" cy="64" r="2.2"/>
+    <circle cx="242" cy="54" r="1.8"/>
+    <circle cx="386" cy="82" r="2"/>
+    <circle cx="76" cy="272" r="1.8"/>
+    <circle cx="312" cy="288" r="2.2"/>
+  </g>
+</svg>

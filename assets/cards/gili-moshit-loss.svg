@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" fill="none">
+  <defs>
+    <radialGradient id="glowA_gili-moshit-loss" cx="26%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#FB7185" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB_gili-moshit-loss" cx="82%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#FBCFE8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strokeG_gili-moshit-loss" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FB7185" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FBCFE8" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="fillG_gili-moshit-loss" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.10"/>
+    </linearGradient>
+    <filter id="soft_gili-moshit-loss" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="480" height="340" fill="url(#glowA_gili-moshit-loss)"/>
+  <rect width="480" height="340" fill="url(#glowB_gili-moshit-loss)"/>
+  <circle cx="132" cy="168" r="108" fill="#F472B6" opacity="0.11" filter="url(#soft_gili-moshit-loss)"/>
+  <path d="M-20 278 C110 218, 250 310, 500 226" stroke="#F472B6" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M-20 302 C140 248, 290 326, 500 258" stroke="#FB7185" stroke-opacity="0.16" stroke-width="1.2"/>
+  <g stroke="url(#strokeG_gili-moshit-loss)" fill="url(#fillG_gili-moshit-loss)" stroke-linecap="round" stroke-linejoin="round">
+    
+      <path d="M138 66 C152 90 158 106 158 120 C158 134 149 144 138 144 C127 144 118 134 118 120 C118 106 124 90 138 66 Z" stroke-width="2.5"/>
+      <path d="M138 96 C144 108 146 116 146 123 C146 130 142 135 138 135 C134 135 130 130 130 123 C130 116 132 108 138 96 Z" stroke-width="1.5" fill="none"/>
+      <rect x="116" y="154" width="44" height="92" rx="10" stroke-width="2.4"/>
+      <path d="M66 218 C82 246 108 262 138 262 C168 262 194 246 210 218" stroke-width="2.6" fill="none"/>
+      <path d="M52 192 C70 226 98 244 128 248" stroke-width="2" fill="none" opacity="0.75"/>
+      <path d="M224 192 C206 226 178 244 148 248" stroke-width="2" fill="none" opacity="0.75"/>
+      <circle cx="138" cy="114" r="56" stroke-width="1.2" stroke-dasharray="4 8" fill="none" opacity="0.55"/>
+    
+  </g>
+  <g fill="#F472B6" opacity="0.45">
+    <circle cx="52" cy="64" r="2.2"/>
+    <circle cx="242" cy="54" r="1.8"/>
+    <circle cx="386" cy="82" r="2"/>
+    <circle cx="76" cy="272" r="1.8"/>
+    <circle cx="312" cy="288" r="2.2"/>
+  </g>
+</svg>

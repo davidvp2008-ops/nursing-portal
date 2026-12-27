@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" fill="none">
+  <defs>
+    <radialGradient id="glowA_sabine-labour" cx="26%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#FB7185" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB_sabine-labour" cx="82%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#FBCFE8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strokeG_sabine-labour" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FB7185" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FBCFE8" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="fillG_sabine-labour" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.10"/>
+    </linearGradient>
+    <filter id="soft_sabine-labour" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="480" height="340" fill="url(#glowA_sabine-labour)"/>
+  <rect width="480" height="340" fill="url(#glowB_sabine-labour)"/>
+  <circle cx="132" cy="168" r="108" fill="#F472B6" opacity="0.11" filter="url(#soft_sabine-labour)"/>
+  <path d="M-20 278 C110 218, 250 310, 500 226" stroke="#F472B6" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M-20 302 C140 248, 290 326, 500 258" stroke="#FB7185" stroke-opacity="0.16" stroke-width="1.2"/>
+  <g stroke="url(#strokeG_sabine-labour)" fill="url(#fillG_sabine-labour)" stroke-linecap="round" stroke-linejoin="round">
+    
+      <circle cx="144" cy="168" r="92" stroke-width="1.5" stroke-dasharray="6 8" fill="none" opacity="0.55"/>
+      <circle cx="144" cy="168" r="68" stroke-width="2" fill="none" opacity="0.75"/>
+      <circle cx="144" cy="168" r="44" stroke-width="2.4"/>
+      <path d="M144 92 C164 122 164 152 144 172 C124 152 124 122 144 92 Z" stroke-width="2.2"/>
+      <path d="M94 136 C122 146 138 162 144 176 C124 178 104 164 94 136 Z" stroke-width="2"/>
+      <path d="M194 136 C166 146 150 162 144 176 C164 178 184 164 194 136 Z" stroke-width="2"/>
+      <path d="M40 246 C86 224, 128 266, 174 244 C216 224, 254 258, 298 238" stroke-width="2.2" fill="none"/>
+    
+  </g>
+  <g fill="#F472B6" opacity="0.45">
+    <circle cx="52" cy="64" r="2.2"/>
+    <circle cx="242" cy="54" r="1.8"/>
+    <circle cx="386" cy="82" r="2"/>
+    <circle cx="76" cy="272" r="1.8"/>
+    <circle cx="312" cy="288" r="2.2"/>
+  </g>
+</svg>

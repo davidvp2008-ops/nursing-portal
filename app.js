@@ -512,8 +512,14 @@ function renderTabs(filteredCats) {
    ========================================================================== */
 function createProjectCardHtml(project, category) {
   const isFav = state.favorites.has(project.id);
+  const bgArtPath = `assets/cards/${project.id}.svg`;
   return `
     <article class="project-card" style="--card-accent: ${category.accent};">
+      <div class="card-bg-layer" aria-hidden="true">
+        <img src="${bgArtPath}" alt="" class="card-bg-art" loading="lazy" />
+        <div class="card-bg-scrim"></div>
+      </div>
+
       <div class="card-chrome">
         <div class="chrome-left">
           <span class="card-num">${project.num}</span>

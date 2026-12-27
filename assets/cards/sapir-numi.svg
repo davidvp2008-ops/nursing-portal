@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" fill="none">
+  <defs>
+    <radialGradient id="glowA_sapir-numi" cx="26%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#3E7BD6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB_sapir-numi" cx="82%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#8FDFF4" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0B1030" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strokeG_sapir-numi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#3E7BD6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8FDFF4" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="fillG_sapir-numi" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#3E7BD6" stop-opacity="0.10"/>
+    </linearGradient>
+    <filter id="soft_sapir-numi" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="480" height="340" fill="url(#glowA_sapir-numi)"/>
+  <rect width="480" height="340" fill="url(#glowB_sapir-numi)"/>
+  <circle cx="132" cy="168" r="108" fill="#38BDF8" opacity="0.11" filter="url(#soft_sapir-numi)"/>
+  <path d="M-20 278 C110 218, 250 310, 500 226" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M-20 302 C140 248, 290 326, 500 258" stroke="#3E7BD6" stroke-opacity="0.16" stroke-width="1.2"/>
+  <g stroke="url(#strokeG_sapir-numi)" fill="url(#fillG_sapir-numi)" stroke-linecap="round" stroke-linejoin="round">
+    
+      <path d="M168 78 C126 78 92 112 92 154 C92 196 126 230 168 230 C190 230 210 220 224 205 C212 208 200 209 188 205 C154 195 134 159 144 124 C149 105 159 89 174 79 C172 78 170 78 168 78 Z" stroke-width="2.6"/>
+      <path d="M48 242 H214 C232 242 244 230 244 216 C244 203 234 192 221 190 C216 172 199 160 180 160 C164 160 150 168 143 181 C138 178 131 176 124 176 C106 176 92 190 92 207 C92 208 92 210 92 211 C70 212 52 224 48 242 Z" stroke-width="2.2"/>
+      <path d="M228 92 L233 106 L247 111 L233 116 L228 130 L223 116 L209 111 L223 106 Z" stroke-width="1.8"/>
+      <path d="M74 96 L77 104 L85 107 L77 110 L74 118 L71 110 L63 107 L71 104 Z" stroke-width="1.6"/>
+      <path d="M268 150 L271 157 L278 160 L271 163 L268 170 L265 163 L258 160 L265 157 Z" stroke-width="1.5"/>
+    
+  </g>
+  <g fill="#38BDF8" opacity="0.45">
+    <circle cx="52" cy="64" r="2.2"/>
+    <circle cx="242" cy="54" r="1.8"/>
+    <circle cx="386" cy="82" r="2"/>
+    <circle cx="76" cy="272" r="1.8"/>
+    <circle cx="312" cy="288" r="2.2"/>
+  </g>
+</svg>
