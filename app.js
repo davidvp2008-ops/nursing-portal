@@ -1,5 +1,5 @@
 /* ==========================================================================
-   מניפת הסיעוד — Clinical Subcategories & Interactive Open-Fan Controller
+   NurseIL - מאגר מידע לאחיות בישראל — Clinical Subcategories & Open-Fan Controller
    All 6 subgroups and 23 nursing projects in the midnight-navy design system.
    ========================================================================== */
 
