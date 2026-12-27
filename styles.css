@@ -536,23 +536,6 @@ body {
   pointer-events: auto;
 }
 
-/* Subtle vertical glass rib lines */
-.blade-surface::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background:
-    repeating-linear-gradient(
-      90deg,
-      rgba(143, 223, 244, 0.08) 0px,
-      rgba(143, 223, 244, 0.08) 1px,
-      transparent 1px,
-      transparent 16px
-    );
-  pointer-events: none;
-}
-
 /* Luminous cyan top sheen line */
 .blade-surface::after {
   content: "";
