@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#g)" />
-  <path d="M32 17v30M17 32h30" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" />
-  <path d="M14 46c5.2-4.2 11.4-6.4 18-6.4s12.8 2.2 18 6.4" stroke="rgba(255,255,255,0.58)" stroke-width="2.6" stroke-linecap="round" />
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="#0B1030" />
+  <rect x="5" y="5" width="54" height="54" rx="17" stroke="url(#g)" stroke-width="2.5" />
+  <path d="M32 18v28M18 32h28" stroke="url(#g)" stroke-width="5" stroke-linecap="round" />
+  <path d="M15 46c5-4 11-6 17-6s12 2 17 6" stroke="#8FDFF4" stroke-opacity="0.55" stroke-width="2.4" stroke-linecap="round" />
   <defs>
-    <linearGradient id="g" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0f766e" />
-      <stop offset="1" stop-color="#0e4f6c" />
+    <linearGradient id="g" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35C6E8" />
+      <stop offset="0.5" stop-color="#3E7BD6" />
+      <stop offset="1" stop-color="#6B4BC8" />
     </linearGradient>
   </defs>
 </svg>

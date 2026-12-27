@@ -1,6 +1,6 @@
 /* ==========================================================================
    מניפת הסיעוד — Clinical Subcategories & Interactive Open-Fan Controller
-   All 6 subgroups and 23 nursing projects consolidated from the Cohort 2 portal.
+   All 6 subgroups and 23 nursing projects in the midnight-navy design system.
    ========================================================================== */
 
 const CATEGORIES = [
@@ -9,9 +9,7 @@ const CATEGORIES = [
     name: "ילדים ויילודים",
     tagline: "פגים, חיסונים ובטיחות",
     description: "כלים קליניים, פרוטוקולים ולומדות לטיפול ביילודים, פגים, ילדים והדרכת הורים.",
-    color: "#0284c7",
-    lightBg: "#eef8ff",
-    border: "rgba(2, 132, 199, 0.28)",
+    accent: "#38BDF8",
     angle: 67.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="12" cy="12" r="8.5"/>
@@ -63,9 +61,7 @@ const CATEGORIES = [
     name: "מיילדות",
     tagline: "לידה, הנקה וליווי",
     description: "משאבים מקצועיים לצוותי מיילדות, הכנה ללידה, הדרכת הנקה וליווי במצבי אובדן הריון.",
-    color: "#be185d",
-    lightBg: "#fff1f6",
-    border: "rgba(190, 24, 93, 0.26)",
+    accent: "#F472B6",
     angle: 40.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
       <path d="M12 20.5s-7-4.5-8.5-9.2C2.3 7.8 4.8 4.5 8.1 4.5c1.8 0 3.2 1 3.9 2.3.7-1.3 2.1-2.3 3.9-2.3 3.3 0 5.8 3.3 4.6 6.8-1.5 4.7-8.5 9.2-8.5 9.2z"/>
@@ -106,9 +102,7 @@ const CATEGORIES = [
     name: "ניהול ונהלים",
     tagline: "פרוטוקולים וצ׳קליסטים",
     description: "מרכזי נהלים רפואיים, רשימות תיוג לטיפול נמרץ ושיתוף הצלחות וידע ארגוני באגפי הסיעוד.",
-    color: "#4338ca",
-    lightBg: "#f1f2ff",
-    border: "rgba(67, 56, 202, 0.26)",
+    accent: "#818CF8",
     angle: 13.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
       <rect x="5" y="4" width="14" height="17" rx="2.5"/>
@@ -151,9 +145,7 @@ const CATEGORIES = [
     name: "קהילה",
     tagline: "טריאז׳, פצעים וסוכרת",
     description: "התחום הרחב ביותר במניפה: חיסונים בקהילה, טריאז׳, טיפול בפצעים, סוכרת, גיהות תעסוקתית וסימולציות VR.",
-    color: "#0f766e",
-    lightBg: "#edfbf8",
-    border: "rgba(15, 118, 110, 0.28)",
+    accent: "#35C6E8",
     angle: -13.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
       <path d="M5 12h3l2-5 4 10 2-5h3"/>
@@ -230,9 +222,7 @@ const CATEGORIES = [
     name: "אונקולוגיה ופליאטיבי",
     tagline: "טיפול תומך ואימונותרפיה",
     description: "ידע קליני מתקדם לטיפול פליאטיבי, הקלת תסמינים וניהול רעילות ותופעות לוואי מאימונותרפיה.",
-    color: "#6d28d9",
-    lightBg: "#f5f1ff",
-    border: "rgba(109, 40, 217, 0.26)",
+    accent: "#A78BFA",
     angle: -40.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
       <path d="M12 3c4.2 3 6.5 6.3 6.5 10.2A6.5 6.5 0 0 1 12 20a6.5 6.5 0 0 1-6.5-6.8C5.5 9.3 7.8 6 12 3z"/>
@@ -264,9 +254,7 @@ const CATEGORIES = [
     name: "נפש ואיכות חיים",
     tagline: "CBT, דמנציה ורווחה",
     description: "כלים טיפוליים ב-CBT, תומך החלטות במצבי BPSD, אימון לבריאות וקידום איכות חיים ורווחה נפשית.",
-    color: "#047857",
-    lightBg: "#ecfdf5",
-    border: "rgba(4, 120, 87, 0.26)",
+    accent: "#34D399",
     angle: -67.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
       <path d="M12 20v-7"/>
@@ -315,10 +303,18 @@ const CATEGORIES = [
   }
 ];
 
+// Assign stable 2-digit index badges (01..23) echoing the reference gallery cards
+let globalIndex = 1;
+CATEGORIES.forEach((cat) => {
+  cat.projects.forEach((proj) => {
+    proj.num = String(globalIndex++).padStart(2, "0");
+  });
+});
+
 const FAVORITES_KEY = "nursing_fan_favorites_v1";
 
 const state = {
-  activeCategory: "all", // "all" or category id
+  activeCategory: "all",
   searchQuery: "",
   favoritesOnly: false,
   favorites: loadFavorites()
@@ -353,24 +349,12 @@ function saveFavorites() {
   try {
     localStorage.setItem(FAVORITES_KEY, JSON.stringify([...state.favorites]));
   } catch {
-    // Ignore storage errors in restricted environments
+    // Ignore restricted storage environments
   }
-}
-
-function getAllProjects() {
-  return CATEGORIES.flatMap((cat) =>
-    cat.projects.map((p) => ({ ...p, category: cat }))
-  );
 }
 
 function formatToolCount(count) {
   return count === 1 ? "כלי אחד" : `${count} כלים`;
-}
-
-function getInitials(name) {
-  const parts = name.trim().split(/\s+/);
-  if (parts.length === 1) return parts[0].slice(0, 2);
-  return (parts[0][0] || "") + (parts[1][0] || "");
 }
 
 function matchesSearch(project, category, query) {
@@ -408,7 +392,6 @@ function getFilteredCategories() {
 function renderFanBlades(filteredCats) {
   const hasFilter = Boolean(state.searchQuery.trim()) || state.favoritesOnly;
 
-  // Build once if empty, otherwise update classes/counts cleanly for smooth CSS transitions
   if (fanStage.children.length === 0) {
     fanStage.classList.add("is-unfurling");
 
@@ -420,10 +403,7 @@ function renderFanBlades(filteredCats) {
       btn.setAttribute("role", "tab");
       btn.setAttribute("aria-selected", "false");
       btn.style.setProperty("--blade-angle", `${cat.angle}deg`);
-      btn.style.setProperty("--blade-color", cat.color);
-      btn.style.setProperty("--blade-color-light", cat.lightBg);
-      btn.style.setProperty("--blade-border", cat.border);
-      // Slight natural overlap layering from right to left like a real folding fan
+      btn.style.setProperty("--blade-accent", cat.accent);
       btn.style.zIndex = String(10 + idx);
 
       btn.innerHTML = `
@@ -431,7 +411,7 @@ function renderFanBlades(filteredCats) {
           <span class="blade-icon" aria-hidden="true">${cat.icon}</span>
           <span class="blade-title">${cat.name}</span>
           <span class="blade-tagline">${cat.tagline}</span>
-          <span class="blade-count" data-role="count">${cat.projects.length} כלים</span>
+          <span class="blade-count" data-role="count">${formatToolCount(cat.projects.length)}</span>
         </span>
         <span class="blade-stick" aria-hidden="true"></span>
       `;
@@ -440,7 +420,6 @@ function renderFanBlades(filteredCats) {
       fanStage.appendChild(btn);
     });
 
-    // Trigger graceful open-fan unfurl animation on next frame
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
         fanStage.classList.remove("is-unfurling");
@@ -448,7 +427,6 @@ function renderFanBlades(filteredCats) {
     });
   }
 
-  // Sync visual states (active, dimmed, match count)
   filteredCats.forEach((cat) => {
     const blade = fanStage.querySelector(`[data-cat-id="${cat.id}"]`);
     if (!blade) return;
@@ -465,22 +443,19 @@ function renderFanBlades(filteredCats) {
 
     const countEl = blade.querySelector('[data-role="count"]');
     if (countEl) {
-      if (hasFilter) {
-        countEl.textContent = `${cat.filteredProjects.length} מתוך ${cat.projects.length}`;
-      } else {
-        countEl.textContent = formatToolCount(cat.projects.length);
-      }
+      countEl.textContent = hasFilter
+        ? `${cat.filteredProjects.length} מתוך ${cat.projects.length}`
+        : formatToolCount(cat.projects.length);
     }
   });
 
-  // Update central pivot medallion
   if (state.favoritesOnly) {
     const totalFav = filteredCats.reduce((sum, c) => sum + c.filteredProjects.length, 0);
     pivotLabel.textContent = "מועדפים";
     pivotCount.textContent = formatToolCount(totalFav);
   } else if (state.activeCategory === "all") {
     const totalShown = filteredCats.reduce((sum, c) => sum + c.filteredProjects.length, 0);
-    pivotLabel.textContent = "כל התחומים";
+    pivotLabel.textContent = "הכול";
     pivotCount.textContent = formatToolCount(totalShown);
   } else {
     const activeCat = filteredCats.find((c) => c.id === state.activeCategory);
@@ -492,34 +467,32 @@ function renderFanBlades(filteredCats) {
 }
 
 /* ==========================================================================
-   Render Quick Navigation Strip
+   Render Reference-Style Hairline Underline Tabs
    ========================================================================== */
-function renderQuickNav(filteredCats) {
+function renderTabs(filteredCats) {
   const totalAll = filteredCats.reduce((sum, c) => sum + c.filteredProjects.length, 0);
-  const allBtnHtml = `
-    <button type="button" class="quick-pill ${state.activeCategory === "all" && !state.favoritesOnly ? "is-active" : ""}" data-quick-id="all">
-      <span class="pill-dot"></span>
-      <span>כל התחומים (${totalAll})</span>
+  const allTab = `
+    <button type="button" class="tab" data-quick-id="all" aria-pressed="${state.activeCategory === "all" && !state.favoritesOnly}">
+      הכול<sup>${totalAll}</sup>
     </button>
   `;
 
-  const catBtnsHtml = filteredCats
+  const catTabs = filteredCats
     .map(
       (cat) => `
       <button
         type="button"
-        class="quick-pill ${state.activeCategory === cat.id ? "is-active" : ""}"
+        class="tab"
         data-quick-id="${cat.id}"
-        style="--pill-color: ${cat.color};"
+        aria-pressed="${state.activeCategory === cat.id}"
       >
-        <span class="pill-dot"></span>
-        <span>${cat.name} (${cat.filteredProjects.length})</span>
+        ${cat.name}<sup>${cat.filteredProjects.length}</sup>
       </button>
     `
     )
     .join("");
 
-  quickNavStrip.innerHTML = allBtnHtml + catBtnsHtml;
+  quickNavStrip.innerHTML = allTab + catTabs;
 
   quickNavStrip.querySelectorAll("[data-quick-id]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -535,16 +508,16 @@ function renderQuickNav(filteredCats) {
 }
 
 /* ==========================================================================
-   Render Projects Section & Cards
+   Render Glassmorphic Project Cards
    ========================================================================== */
-function createProjectCardHtml(project, category, showCategoryTag) {
+function createProjectCardHtml(project, category) {
   const isFav = state.favorites.has(project.id);
   return `
-    <article class="project-card" style="--card-accent: ${category.color};">
-      <div class="card-top">
-        <div class="card-badges">
-          <span class="card-type-badge">${project.type}</span>
-          ${showCategoryTag ? `<span class="card-cat-badge">${category.name}</span>` : ""}
+    <article class="project-card" style="--card-accent: ${category.accent};">
+      <div class="card-chrome">
+        <div class="chrome-left">
+          <span class="card-num">${project.num}</span>
+          <span class="card-type-pill">${project.type}</span>
         </div>
         <button
           type="button"
@@ -559,29 +532,22 @@ function createProjectCardHtml(project, category, showCategoryTag) {
         </button>
       </div>
 
-      <h4 class="card-title">${project.title}</h4>
-      <p class="card-desc">${project.description}</p>
-
-      <div class="card-footer">
-        <div class="creator-chip">
-          <span class="creator-avatar" aria-hidden="true">${getInitials(project.creator)}</span>
-          <span class="creator-meta">
-            <span class="creator-label">פיתוח מקצועי</span>
-            <span class="creator-name" title="${project.creator}">${project.creator}</span>
-          </span>
-        </div>
+      <div class="card-body">
+        <span class="card-cat">${category.name}</span>
+        <h3 class="card-creator">${project.creator}</h3>
+        <div class="card-title">${project.title}</div>
+        <p class="card-desc">${project.description}</p>
 
         <a
-          class="open-tool-btn"
+          class="card-go"
           href="${project.url}"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <span>פתיחת הכלי</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M14 5h5v5"/>
-            <path d="M10 14L19 5"/>
-            <path d="M19 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>
+          <span>לצפייה בפרויקט</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5" />
+            <path d="M11 6l-6 6 6 6" />
           </svg>
         </a>
       </div>
@@ -596,64 +562,42 @@ function renderProjects(filteredCats) {
       ? filteredCats.find((c) => c.id === state.activeCategory)
       : null;
 
-  // Header metadata of the projects panel
   if (state.favoritesOnly) {
     const favTotal = filteredCats.reduce((s, c) => s + c.filteredProjects.length, 0);
     activeCategoryMeta.innerHTML = `
-      <span class="meta-icon-box" style="background: #fef3c7; color: #b45309;">
-        <svg viewBox="0 0 24 24" fill="#d97706" stroke="#b45309" stroke-width="1.6">
-          <path d="M12 3.5l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.4 6.6 20.3l1-6.1-4.4-4.3 6.1-.9L12 3.5z" stroke-linejoin="round" />
-        </svg>
-      </span>
-      <div>
-        <h2 class="meta-heading">הכלים המועדפים שלי (${favTotal})</h2>
-        <p class="meta-sub">גישה מהירה לכלים הקליניים שסימנתם לשימוש יומיומי.</p>
-      </div>
+      <h2>הכלים המועדפים שלי (${favTotal})</h2>
+      <p>גישה מהירה לכלים הקליניים שסימנתם לשימוש שוטף.</p>
     `;
     showAllBtn.hidden = false;
   } else if (activeCatObj) {
     activeCategoryMeta.innerHTML = `
-      <span class="meta-icon-box" style="background: ${activeCatObj.lightBg}; color: ${activeCatObj.color};">
-        ${activeCatObj.icon}
-      </span>
-      <div>
-        <h2 class="meta-heading">${activeCatObj.name} (${activeCatObj.filteredProjects.length})</h2>
-        <p class="meta-sub">${activeCatObj.description}</p>
-      </div>
+      <h2>${activeCatObj.name}</h2>
+      <p>${activeCatObj.description}</p>
     `;
     showAllBtn.hidden = false;
   } else {
     const totalVisible = filteredCats.reduce((s, c) => s + c.filteredProjects.length, 0);
     activeCategoryMeta.innerHTML = `
-      <span class="meta-icon-box">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 3v18M3 12h18"/>
-          <circle cx="12" cy="12" r="9"/>
-        </svg>
-      </span>
-      <div>
-        <h2 class="meta-heading">${hasSearch ? `תוצאות חיפוש (${totalVisible})` : "כל תחומי המניפה"}</h2>
-        <p class="meta-sub">
-          ${hasSearch
-            ? `מציג כלים התואמים לחיפוש "${state.searchQuery.trim()}" מכל תתי-הקטגוריות.`
-            : "סקירה מלאה של כל 23 הפרויקטים והכלים המקצועיים, מסודרים לפי תחומי הליבה בסיעוד."}
-        </p>
-      </div>
+      <h2>${hasSearch ? `תוצאות חיפוש (${totalVisible})` : "פרויקטים וכלים קליניים"}</h2>
+      <p>${
+        hasSearch
+          ? `מציג כלים התואמים לחיפוש "${state.searchQuery.trim()}" מכל תתי-הקטגוריות.`
+          : "לחיצה על כל כרטיס פותחת את הכלי בלשונית חדשה — מסודרים לפי תחומי המניפה."
+      }</p>
     `;
     showAllBtn.hidden = !hasSearch;
   }
 
-  // Body content
   const categoriesToDisplay = activeCatObj
     ? [activeCatObj]
     : filteredCats.filter((c) => c.filteredProjects.length > 0);
 
-  const totalDisplayedProjects = categoriesToDisplay.reduce(
+  const totalDisplayed = categoriesToDisplay.reduce(
     (sum, c) => sum + c.filteredProjects.length,
     0
   );
 
-  if (totalDisplayedProjects === 0) {
+  if (totalDisplayed === 0) {
     projectsContainer.innerHTML = `
       <div class="empty-state">
         <h3>${state.favoritesOnly ? "עדיין לא נשמרו כלים במועדפים" : "לא נמצאו כלים תואמים"}</h3>
@@ -662,13 +606,11 @@ function renderProjects(filteredCats) {
             ? "לחצו על סמל הכוכב בכרטיס של כל כלי כדי לשמור אותו לגישה מהירה."
             : "נסו מילת חיפוש אחרת או בחרו תחום אחר מתוך המניפה."
         }</p>
-        <button type="button" class="btn-outline" id="resetEmptyBtn">איפוס תצוגה לכל הכלים</button>
+        <button type="button" class="reset-filter-btn" id="resetEmptyBtn">איפוס תצוגה לכל הכלים</button>
       </div>
     `;
     const resetEmptyBtn = document.getElementById("resetEmptyBtn");
-    if (resetEmptyBtn) {
-      resetEmptyBtn.addEventListener("click", resetAllFilters);
-    }
+    if (resetEmptyBtn) resetEmptyBtn.addEventListener("click", resetAllFilters);
     return;
   }
 
@@ -676,7 +618,7 @@ function renderProjects(filteredCats) {
     projectsContainer.innerHTML = `
       <div class="cards-grid">
         ${activeCatObj.filteredProjects
-          .map((proj) => createProjectCardHtml(proj, activeCatObj, false))
+          .map((proj) => createProjectCardHtml(proj, activeCatObj))
           .join("")}
       </div>
     `;
@@ -684,7 +626,7 @@ function renderProjects(filteredCats) {
     projectsContainer.innerHTML = categoriesToDisplay
       .map(
         (cat) => `
-        <div class="category-group-block" style="--group-color: ${cat.color};">
+        <div class="category-group-block" style="--group-color: ${cat.accent};">
           <div class="group-header">
             <div class="group-header-title">
               <span class="group-color-bar" aria-hidden="true"></span>
@@ -697,7 +639,7 @@ function renderProjects(filteredCats) {
           </div>
           <div class="cards-grid">
             ${cat.filteredProjects
-              .map((proj) => createProjectCardHtml(proj, cat, false))
+              .map((proj) => createProjectCardHtml(proj, cat))
               .join("")}
           </div>
         </div>
@@ -706,22 +648,19 @@ function renderProjects(filteredCats) {
       .join("");
   }
 
-  // Bind card favorite buttons
   projectsContainer.querySelectorAll("[data-fav-id]").forEach((btn) => {
     btn.addEventListener("click", () => toggleFavorite(btn.dataset.favId));
   });
 
-  // Bind group focus links
   projectsContainer.querySelectorAll("[data-focus-cat]").forEach((btn) => {
     btn.addEventListener("click", () => selectCategory(btn.dataset.focusCat, true));
   });
 }
 
 /* ==========================================================================
-   State Actions & Interactions
+   State Actions
    ========================================================================== */
 function selectCategory(catId, scrollToPanel = false) {
-  // Clicking the already active fan blade toggles cleanly back to "all"
   if (catId !== "all" && state.activeCategory === catId && !state.favoritesOnly) {
     state.activeCategory = "all";
   } else {
@@ -731,12 +670,9 @@ function selectCategory(catId, scrollToPanel = false) {
   renderApp();
 
   if (scrollToPanel && state.activeCategory !== "all") {
-    const panel = document.getElementById("projectsSection");
+    const panel = document.getElementById("projects");
     if (panel) {
-      const rect = panel.getBoundingClientRect();
-      if (rect.top > window.innerHeight * 0.72) {
-        panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      }
+      panel.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
 }
@@ -761,21 +697,18 @@ function resetAllFilters() {
 }
 
 function renderApp() {
-  // Sync body ambient theme with active blade
   document.body.dataset.activeTheme = state.activeCategory;
-
-  // Sync favorites UI
   favCountEl.textContent = String(state.favorites.size);
   favoritesToggle.setAttribute("aria-pressed", String(state.favoritesOnly));
 
   const filteredCats = getFilteredCategories();
   renderFanBlades(filteredCats);
-  renderQuickNav(filteredCats);
+  renderTabs(filteredCats);
   renderProjects(filteredCats);
 }
 
 /* ==========================================================================
-   Event Listeners & Keyboard Navigation
+   Events & Keyboard Navigation
    ========================================================================== */
 fanPivotBtn.addEventListener("click", () => {
   state.favoritesOnly = false;
@@ -794,7 +727,6 @@ resetBrandBtn.addEventListener("click", (e) => {
 searchInput.addEventListener("input", (e) => {
   state.searchQuery = e.target.value;
   clearSearchBtn.hidden = !state.searchQuery.trim();
-  // When searching, broaden view to all categories so matching tools appear immediately
   if (state.searchQuery.trim() && state.activeCategory !== "all") {
     state.activeCategory = "all";
   }
@@ -813,22 +745,22 @@ favoritesToggle.addEventListener("click", () => {
   state.favoritesOnly = !state.favoritesOnly;
   if (state.favoritesOnly) {
     state.activeCategory = "all";
+    const panel = document.getElementById("projects");
+    if (panel) panel.scrollIntoView({ behavior: "smooth", block: "start" });
   }
   renderApp();
 });
 
-// Keyboard arrow navigation across the open fan blades (RTL-aware)
 fanStage.addEventListener("keydown", (e) => {
   if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
   const blades = [...fanStage.querySelectorAll(".fan-blade")];
   const currentIdx = blades.indexOf(document.activeElement);
   if (currentIdx === -1) return;
   e.preventDefault();
-  // In RTL, ArrowLeft moves to next blade (leftward across the fan), ArrowRight moves to previous
   const delta = e.key === "ArrowLeft" ? 1 : -1;
   const nextIdx = (currentIdx + delta + blades.length) % blades.length;
   blades[nextIdx].focus();
 });
 
-// Initial Boot
+// Boot
 renderApp();

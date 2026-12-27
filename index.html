@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>מניפת הסיעוד | מרכז כלים ופרויקטים לאחיות ולאנשי מקצוע</title>
-  <meta name="description" content="פורטל מרכז לאחיות ולאנשי מקצוע בסיעוד — כל תתי-הקטגוריות והכלים הקליניים במניפה אינטראקטיבית אחת." />
-  <meta name="theme-color" content="#0f766e" />
+  <meta name="description" content="פורטל מרכז לאחיות ולאנשי מקצוע בסיעוד — כל 6 תחומי הליבה ו-23 הפרויקטים הקליניים במניפה פתוחה ואינטראקטיבית." />
+  <meta name="theme-color" content="#0B1030" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:title" content="מניפת הסיעוד | מרכז כלים ופרויקטים לאחיות ולאנשי מקצוע" />
@@ -13,64 +13,38 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;800&family=Heebo:wght@400;500;600;700&family=Rubik:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-active-theme="all">
-  <!-- Layered Thematic Nursing Background -->
-  <div class="bg-canvas" aria-hidden="true">
-    <div class="bg-artwork"></div>
-    <div class="bg-ambient-glow"></div>
-    <div class="bg-grid-texture"></div>
-    <svg class="bg-pulse-wave" viewBox="0 0 1440 220" preserveAspectRatio="none" fill="none">
-      <path
-        d="M0 130 L270 130 L300 130 L318 110 L334 152 L354 52 L374 176 L392 120 L408 130 L740 130 L772 130 L788 114 L802 146 L820 68 L838 168 L854 122 L870 130 L1440 130"
-        stroke="currentColor"
-        stroke-width="1.6"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      />
-    </svg>
-  </div>
 
-  <!-- Top Professional Header -->
-  <header class="site-header">
-    <div class="header-inner">
+  <!-- Crisp Institutional White Topbar (matching reference topbar) -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
       <a href="#top" class="brand" id="resetBrandBtn" aria-label="מניפת הסיעוד - דף הבית">
         <span class="brand-emblem" aria-hidden="true">
-          <svg viewBox="0 0 40 40" fill="none">
-            <rect x="2" y="2" width="36" height="36" rx="12" fill="url(#brandGrad)" />
-            <path d="M20 11v18M11 20h18" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" />
-            <path d="M9 28.5c3.2-2.6 7-4 11-4s7.8 1.4 11 4" stroke="rgba(255,255,255,0.55)" stroke-width="1.6" stroke-linecap="round" />
+          <svg viewBox="0 0 44 44" fill="none">
+            <rect x="2" y="2" width="40" height="40" rx="12" fill="#0B1030" />
+            <rect x="2.75" y="2.75" width="38.5" height="38.5" rx="11.25" stroke="url(#topGrad)" stroke-width="1.5" />
+            <path d="M22 12v20M12 22h20" stroke="url(#topGrad)" stroke-width="3.4" stroke-linecap="round" />
+            <path d="M10.5 31.5c3.4-2.6 7.3-4 11.5-4s8.1 1.4 11.5 4" stroke="#8FDFF4" stroke-opacity="0.65" stroke-width="1.6" stroke-linecap="round" />
             <defs>
-              <linearGradient id="brandGrad" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#0f766e" />
-                <stop offset="1" stop-color="#0e4f6c" />
+              <linearGradient id="topGrad" x1="4" y1="4" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#35C6E8" />
+                <stop offset="0.5" stop-color="#3E7BD6" />
+                <stop offset="1" stop-color="#6B4BC8" />
               </linearGradient>
             </defs>
           </svg>
         </span>
         <span class="brand-text">
           <span class="brand-title">מניפת הסיעוד</span>
-          <span class="brand-subtitle">מרכז כלים דיגיטליים לאחיות ולאנשי מקצוע</span>
+          <span class="brand-subtitle">מרכז כלים דיגיטליים לאחיות ולאנשי מקצוע · מחזור שני</span>
         </span>
       </a>
 
-      <div class="header-controls">
-        <label class="search-box" for="searchInput">
-          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="11" cy="11" r="7" />
-            <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
-          </svg>
-          <input
-            type="search"
-            id="searchInput"
-            placeholder="חיפוש כלי, תחום או יוצר/ת (למשל: חיסונים, לידה, פצעים...)"
-            autocomplete="off"
-          />
-          <button type="button" id="clearSearchBtn" class="clear-search" aria-label="ניקוי חיפוש" hidden>&times;</button>
-        </label>
-
+      <div class="topbar-actions">
+        <a href="#projects" class="topbar-link">לכל הפרויקטים</a>
         <button type="button" class="favorites-toggle" id="favoritesToggle" aria-pressed="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
             <path d="M12 3.5l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.4 6.6 20.3l1-6.1-4.4-4.3 6.1-.9L12 3.5z" stroke-linejoin="round" />
@@ -82,108 +56,203 @@
     </div>
   </header>
 
-  <main id="top" class="main-shell">
-    <!-- Hero Intro -->
-    <section class="hero-intro">
-      <div class="hero-badge">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        <span>פורטל מקצועי לצוותי סיעוד · מחזור שני</span>
-      </div>
-      <h1 class="hero-title">כל תחומי הידע והכלים הקליניים במניפה אחת</h1>
-      <p class="hero-desc">
-        בחרו תחום קליני מתוך המניפה הפתוחה כדי לפתוח ישירות את הפרויקטים, הלומדות, הפרוטוקולים וכלי התמיכה בהחלטות שפותחו על ידי אחיות ואחים מקצועיים.
-      </p>
+  <main id="top">
+    <!-- Midnight-Navy Atmospheric Hero + Interactive Open Fan -->
+    <section class="hero-fan-band">
+      <div class="hero-bg-photo" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-dots" aria-hidden="true"></div>
 
-      <div class="hero-metrics" aria-label="נתוני המאגר">
-        <div class="metric-pill">
-          <strong>6</strong>
-          <span>תחומי סיעוד</span>
+      <!-- Animated Luminous Light Ribbons (signature motif from reference site) -->
+      <svg class="ribbons" viewBox="0 0 1440 760" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="rg1" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#3E7BD6" stop-opacity="0" />
+            <stop offset="35%" stop-color="#3E7BD6" stop-opacity="0.55" />
+            <stop offset="70%" stop-color="#35C6E8" stop-opacity="0.6" />
+            <stop offset="100%" stop-color="#35C6E8" stop-opacity="0" />
+          </linearGradient>
+          <linearGradient id="rg2" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#6B4BC8" stop-opacity="0" />
+            <stop offset="30%" stop-color="#35C6E8" stop-opacity="0.48" />
+            <stop offset="65%" stop-color="#5FA8EE" stop-opacity="0.55" />
+            <stop offset="100%" stop-color="#8FDFF4" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+        <path class="ribbon r1" d="M-80 210 C260 95, 580 320, 960 190 C1180 115, 1340 165, 1520 120" stroke="url(#rg1)" stroke-width="2" />
+        <path class="ribbon r2" d="M-80 560 C310 640, 620 430, 1020 530 C1230 580, 1360 470, 1520 510" stroke="url(#rg2)" stroke-width="1.6" />
+      </svg>
+
+      <div class="wrap hero-inner">
+        <div class="hero-intro">
+          <div class="kicker">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span>פורטל מקצועי לצוותי סיעוד · מחזור שני</span>
+            <span class="kicker-line kicker-line-flip" aria-hidden="true"></span>
+          </div>
+
+          <h1 class="hero-title">
+            מניפת <span class="accent">הסיעוד</span> והכלים הקליניים
+          </h1>
+
+          <p class="course-name">
+            כל 6 תחומי הידע ו-23 הפרויקטים המקצועיים של צוותי האחיות במניפה פתוחה אחת
+          </p>
+          <p class="course-meta">
+            לחצו על כל עלה במניפה הפתוחה כדי להתמקד בתחום הקליני ולפתוח ישירות את הלומדות, הפרוטוקולים, הסימולטורים וכלי התמיכה בהחלטות.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="cta">
+              <span>לעיון בכל 23 הכלים</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M6 13l6 6 6-6" />
+              </svg>
+            </a>
+            <div class="hero-stats" aria-label="נתוני המאגר">
+              <span><strong>6</strong> תחומי ליבה</span>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <span><strong>23</strong> כלים פעילים</span>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <span><strong>22</strong> יוצרים ויוצרות</span>
+            </div>
+          </div>
         </div>
-        <div class="metric-divider" aria-hidden="true"></div>
-        <div class="metric-pill">
-          <strong>23</strong>
-          <span>כלים ופרויקטים פעילים</span>
-        </div>
-        <div class="metric-divider" aria-hidden="true"></div>
-        <div class="metric-pill">
-          <strong>22</strong>
-          <span>יוצרים ויוצרות</span>
+
+        <!-- THE INTERACTIVE OPEN FAN (מניפה פתוחה) -->
+        <div class="fan-section" aria-label="מניפת תתי-קטגוריות בסיעוד">
+          <div class="fan-stage-wrapper">
+            <div class="fan-halo" aria-hidden="true">
+              <svg viewBox="0 0 960 490" fill="none">
+                <path d="M60 468 A420 420 0 0 1 900 468" stroke="url(#haloGrad)" stroke-width="1.2" stroke-dasharray="4 8" opacity="0.52" />
+                <path d="M148 468 A332 332 0 0 1 812 468" stroke="#8FDFF4" stroke-width="1" opacity="0.22" />
+                <defs>
+                  <linearGradient id="haloGrad" x1="60" y1="468" x2="900" y2="468" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#35C6E8" />
+                    <stop offset="0.5" stop-color="#8FDFF4" />
+                    <stop offset="1" stop-color="#6B4BC8" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <!-- 6 Open Fan Blades -->
+            <div class="fan-stage" id="fanStage" role="tablist" aria-label="תחומי הסיעוד"></div>
+
+            <!-- Glowing Central Pivot Medallion -->
+            <div class="fan-pivot-wrap">
+              <button
+                type="button"
+                class="fan-pivot"
+                id="fanPivotBtn"
+                title="הצגת כל התחומים"
+                aria-label="איפוס לבחירת כל התחומים"
+              >
+                <span class="pivot-ring" aria-hidden="true"></span>
+                <span class="pivot-inner">
+                  <span class="pivot-label" id="pivotLabel">הכול</span>
+                  <span class="pivot-count" id="pivotCount">23 כלים</span>
+                </span>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Open Fan Stage -->
-    <section class="fan-section" aria-label="מניפת תתי-קטגוריות בסיעוד">
-      <div class="fan-stage-wrapper">
-        <!-- Decorative semi-circular halo arcs behind the open fan -->
-        <div class="fan-halo" aria-hidden="true">
-          <svg viewBox="0 0 960 480" fill="none">
-            <path d="M70 460 A410 410 0 0 1 890 460" stroke="currentColor" stroke-width="1" stroke-dasharray="4 8" opacity="0.34" />
-            <path d="M150 460 A330 330 0 0 1 810 460" stroke="currentColor" stroke-width="1" opacity="0.18" />
-          </svg>
-        </div>
-
-        <!-- The 6 Open Fan Blades injected dynamically for clean state sync -->
-        <div class="fan-stage" id="fanStage" role="tablist" aria-label="תחומי הסיעוד"></div>
-
-        <!-- Sculpted Fan Pivot Medallion -->
-        <div class="fan-pivot-wrap">
-          <button
-            type="button"
-            class="fan-pivot"
-            id="fanPivotBtn"
-            title="הצגת כל התחומים"
-            aria-label="איפוס לבחירת כל התחומים"
-          >
-            <span class="pivot-ring" aria-hidden="true"></span>
-            <span class="pivot-inner">
-              <span class="pivot-label" id="pivotLabel">כל התחומים</span>
-              <span class="pivot-count" id="pivotCount">23 כלים</span>
-            </span>
-          </button>
-        </div>
+    <!-- Crisp Light Editorial Divider Band (echoing reference site's institutional rhythm) -->
+    <section class="bridge-band" aria-label="אודות המאגר">
+      <div class="wrap bridge-inner">
+        <span class="bridge-bar" aria-hidden="true"></span>
+        <p class="bridge-text">
+          הכלים בפורטל פותחו על ידי אחיות ואחים מומחים במטרה להנגיש ידע מבוסס-ראיות, פרוטוקולים קליניים, סימולטורים והדרכות מטופלים וצוותים — מכל מקום ובכל משמרת.
+        </p>
       </div>
-
-      <!-- Compact Category Pill Strip (for quick keyboard/mobile switching & clarity) -->
-      <div class="quick-nav-strip" id="quickNavStrip" aria-label="ניווט מהיר בין תחומים"></div>
     </section>
 
-    <!-- Active Category Clinical Panel & Projects Grid -->
-    <section class="projects-section" id="projectsSection" aria-live="polite">
-      <div class="section-toolbar">
-        <div class="active-category-meta" id="activeCategoryMeta">
+    <!-- Deep Midnight-Navy Projects Gallery (matching reference #projects aesthetic) -->
+    <section class="projects-band" id="projects" aria-live="polite">
+      <div class="projects-bg" aria-hidden="true"></div>
+      <div class="projects-veil" aria-hidden="true"></div>
+
+      <div class="wrap projects-inner">
+        <div class="sec-head">
+          <div class="sec-head-text" id="activeCategoryMeta">
+            <!-- Populated dynamically -->
+          </div>
+
+          <div class="sec-controls">
+            <label class="search-field" for="searchInput">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="חיפוש לפי שם, תחום או נושא"
+                autocomplete="off"
+              />
+              <button type="button" id="clearSearchBtn" class="clear-search" aria-label="ניקוי חיפוש" hidden>&times;</button>
+            </label>
+
+            <button type="button" class="reset-filter-btn" id="showAllBtn" hidden>
+              הצגת הכול
+            </button>
+          </div>
+        </div>
+
+        <!-- Reference-style Hairline Underline Category Tabs -->
+        <nav class="tabs" id="quickNavStrip" aria-label="סינון לפי תחום קליני"></nav>
+
+        <!-- Glassmorphic Project Cards Container -->
+        <div id="projectsContainer" class="projects-container">
           <!-- Populated dynamically -->
         </div>
-        <div class="toolbar-actions">
-          <button type="button" class="btn-outline" id="showAllBtn" hidden>
-            הצגת כל 6 התחומים
-          </button>
+
+        <!-- Coming Soon Dashed Glass Cards (echoing reference .card.pending) -->
+        <div class="pending-section" id="pendingSection">
+          <div class="pending-header">
+            <span class="pending-kicker">בדרך למניפה</span>
+            <h3>פרויקטים נוספים שיצטרפו בקרוב</h3>
+          </div>
+          <div class="pending-grid">
+            <div class="pending-card">
+              <span class="pending-tag">בקרוב</span>
+              <strong class="pending-name">יאנה טרבגודה</strong>
+              <span class="pending-sub">פרויקט גמר · מחזור שני</span>
+            </div>
+            <div class="pending-card">
+              <span class="pending-tag">בקרוב</span>
+              <strong class="pending-name">יפעת זהב</strong>
+              <span class="pending-sub">פרויקט גמר · מחזור שני</span>
+            </div>
+            <div class="pending-card">
+              <span class="pending-tag">בקרוב</span>
+              <strong class="pending-name">צופיה רפפורט</strong>
+              <span class="pending-sub">פרויקט גמר · מחזור שני</span>
+            </div>
+            <div class="pending-card">
+              <span class="pending-tag">בקרוב</span>
+              <strong class="pending-name">רונית אפרים</strong>
+              <span class="pending-sub">פרויקט גמר · מחזור שני</span>
+            </div>
+          </div>
         </div>
-      </div>
-
-      <div id="projectsContainer" class="projects-container">
-        <!-- Populated dynamically -->
-      </div>
-    </section>
-
-    <!-- Coming Soon / In Progress Creators -->
-    <section class="coming-soon-band" aria-label="פרויקטים נוספים בדרך">
-      <div class="coming-soon-inner">
-        <div class="coming-soon-badge">בקרוב במניפה</div>
-        <p class="coming-soon-text">
-          פרויקטים נוספים של בוגרות המחזור שיצטרפו למאגר בקרוב:
-          <strong>יאנה טרבגודה</strong> · <strong>יפעת זהב</strong> · <strong>צופיה רפפורט</strong> · <strong>רונית אפרים</strong>
-        </p>
       </div>
     </section>
   </main>
 
+  <!-- Crisp Institutional White Footer (matching reference footer) -->
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="wrap footer-inner">
+      <div class="footer-brand-row">
+        <span class="footer-badge">מניפת הסיעוד · מחזור שני</span>
+      </div>
       <p class="footer-primary">
-        מניפת הסיעוד — מרכז מקצועי המרכז את כלל תתי-הקבוצות והפרויקטים הקליניים של צוותי הסיעוד ממחזור שני.
+        פורטל מקצועי המרכז את כלל תתי-הקבוצות והכלים הקליניים שפותחו על ידי צוותי הסיעוד.
       </p>
-      <p class="footer-note">
+      <p class="footer-fine">
         הכלים מיועדים לאנשי מקצוע בתחום הסיעוד והבריאות כעזר ללמידה, הדרכה ותמיכה בעבודה הקלינית, ואינם מחליפים שיקול דעת קליני ונהלי מוסד עדכניים.
       </p>
     </div>
