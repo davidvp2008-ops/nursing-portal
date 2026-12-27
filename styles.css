@@ -302,20 +302,7 @@ body {
 }
 
 .ribbon {
-  will-change: transform;
-}
-
-.r1 {
-  animation: drift 16s ease-in-out infinite alternate;
-}
-
-.r2 {
-  animation: drift 22s ease-in-out infinite alternate-reverse;
-}
-
-@keyframes drift {
-  0% { transform: translateY(-10px) scaleY(1); }
-  100% { transform: translateY(14px) scaleY(1.04); }
+  transform: none;
 }
 
 .hero-inner {
