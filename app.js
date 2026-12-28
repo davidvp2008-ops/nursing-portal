@@ -220,8 +220,8 @@ const CATEGORIES = [
   {
     id: "oncology",
     name: "אונקולוגיה ופליאטיבי",
-    tagline: "טיפול תומך ואימונותרפיה",
-    description: "ידע קליני מתקדם לטיפול פליאטיבי, הקלת תסמינים וניהול רעילות ותופעות לוואי מאימונותרפיה.",
+    tagline: "טיפול תומך ופליאטיבי",
+    description: "ידע קליני מתקדם, כלים ומדריכים מעשיים לטיפול פליאטיבי, הקלת תסמינים וטיפול תומך.",
     accent: "#A78BFA",
     angle: -40.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -237,15 +237,6 @@ const CATEGORIES = [
         description: "מרכז ידע, מחשבונים ומדריכים מעשיים לצוותי אֲחָיוּת ורפואה בטיפול פליאטיבי ותומך.",
         url: "https://palliativetools.vercel.app/",
         keywords: ["פליאטיבי", "PalliaCare", "טיפול תומך", "כאב", "דוד ליפשיץ"]
-      },
-      {
-        id: "hani-esmo",
-        title: "פורטל ESMO לניהול רעילות מאימונותרפיה",
-        creator: "חני גלקופ",
-        type: "הנחיות אונקולוגיות",
-        description: "פורטל מבוסס הנחיות ESMO לזיהוי, דירוג וניהול רעילות ותופעות לוואי מאימונותרפיה.",
-        url: "https://esmo-guidelines-immunothrapy.vercel.app/",
-        keywords: ["אונקולוגיה", "ESMO", "אימונותרפיה", "רעילות", "חני"]
       }
     ]
   },
