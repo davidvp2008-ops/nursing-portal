@@ -7,8 +7,8 @@ const CATEGORIES = [
   {
     id: "pediatrics",
     name: "ילדים ויילודים",
-    tagline: "פגים, חיסונים ובטיחות",
-    description: "כלים קליניים, פרוטוקולים ולומדות לטיפול ביילודים, פגים, ילדים והדרכת הורים.",
+    tagline: "פגים, שינה ושיקום",
+    description: "כלים קליניים, פרוטוקולים והדרכה לטיפול ביילודים, פגים, פעוטות והדרכת הורים.",
     accent: "#38BDF8",
     angle: 67.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -18,24 +18,6 @@ const CATEGORIES = [
       <path d="M12 3.5c1.1 0 1.8.8 1.8 1.6 0 .8-.7 1.4-1.6 1.4"/>
     </svg>`,
     projects: [
-      {
-        id: "olga-vaccines",
-        title: "לומדים חיסונים בסיעוד",
-        creator: "אולגה אברבוך",
-        type: "לומדה קלינית",
-        description: "לומדה מקצועית לתרגול ולימוד מערך החיסונים והיבטים סיעודיים בילדים.",
-        url: "https://olgaaverbuh1-ops.github.io/learning-immunization-pediatric-course/",
-        keywords: ["חיסונים", "ילדים", "סיעוד", "לומדה", "אולגה"]
-      },
-      {
-        id: "olga-safepad",
-        title: "בטיחות ומניעת היפגעות בילדים: SAFE PAD",
-        creator: "אולגה אברבוך",
-        type: "למידה אינטראקטיבית",
-        description: "משחק ולמידה אינטראקטיבית להדרכה, בטיחות ומניעת היפגעות בקרב ילדים.",
-        url: "https://learning-games-olga-pediatrics.vercel.app/",
-        keywords: ["בטיחות", "היפגעות", "ילדים", "SAFE PAD", "אולגה"]
-      },
       {
         id: "batami-glucose",
         title: "מעקב סוכר ביילודים ופגים",
@@ -152,8 +134,8 @@ const CATEGORIES = [
   {
     id: "community",
     name: "קהילה",
-    tagline: "טריאז׳, פצעים וסוכרת",
-    description: "התחום הרחב ביותר במניפה: חיסונים בקהילה, טריאז׳, טיפול בפצעים, סוכרת וסימולציות במציאות מדומה.",
+    tagline: "טריאז׳, סוכרת ו-VR",
+    description: "סימולטור שיחות טריאז׳, הדרכת סוכרת, מציאות מדומה קלינית וכלים דיגיטליים בקהילה.",
     accent: "#35C6E8",
     angle: -13.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -161,15 +143,6 @@ const CATEGORIES = [
       <circle cx="12" cy="12" r="9"/>
     </svg>`,
     projects: [
-      {
-        id: "veronika-vaxxinet",
-        title: "VaxxiNet: פורטל תדריך החיסונים",
-        creator: "ורוניקה מילחוב",
-        type: "פורטל חיסונים",
-        description: "פורטל מרכז ונגיש להנחיות ותדריך החיסונים עבור אחיות ואחים בקהילה.",
-        url: "https://vaxxinet.vercel.app/",
-        keywords: ["חיסונים", "VaxxiNet", "קהילה", "תדריך", "ורוניקה"]
-      },
       {
         id: "hala-nursecall",
         title: "NurseCall AI: סימולטור שיחות טריאז׳",
@@ -196,15 +169,6 @@ const CATEGORIES = [
         description: "מרכז קליני חדשני ללמידה והתנסות בסביבת מציאות מדומה לצוותי בריאות.",
         url: "https://medverse-vr-hub.vercel.app/",
         keywords: ["VR", "מציאות מדומה", "MedVerse", "סימולציה", "כאמל"]
-      },
-      {
-        id: "lama-wounds",
-        title: "חדר הפצעים: סימולטור ולומדה לאחיות",
-        creator: "למא קטאווי מסארווה",
-        type: "סימולטור ולומדה",
-        description: "סימולטור ולומדה מקצועית לאחיות להערכה, אבחון וטיפול מתקדם בפצעים.",
-        url: "https://wound-room-simulator.vercel.app/",
-        keywords: ["פצעים", "חדר הפצעים", "סימולטור", "לומדה", "למא"]
       },
       {
         id: "svetlana-diabetes",
@@ -243,8 +207,8 @@ const CATEGORIES = [
   {
     id: "mental",
     name: "נפש ואיכות חיים",
-    tagline: "CBT, דמנציה ורווחה",
-    description: "כלים טיפוליים ב-CBT, תומך החלטות במצבי BPSD, אימון לבריאות וקידום איכות חיים ורווחה נפשית.",
+    tagline: "CBT, בריאות ורווחה",
+    description: "כלים טיפוליים ב-CBT, אימון לבריאות וקידום איכות חיים ורווחה נפשית.",
     accent: "#34D399",
     angle: -67.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -271,15 +235,6 @@ const CATEGORIES = [
         description: "יומני תיעוד ושאלונים קליניים מובנים לתמיכה בטיפול קוגניטיבי-התנהגותי (CBT).",
         url: "https://cbt-ahron-bek-szq2.vercel.app/",
         keywords: ["CBT", "נפש", "יומנים", "שאלונים", "דיאנה"]
-      },
-      {
-        id: "revital-bpsd",
-        title: "תומך החלטות BPSD: מודל DICE",
-        creator: "רויטל מדינה",
-        type: "תומך החלטות",
-        description: "כלי קליני מובנה לפי מודל DICE להתמודדות עם תסמינים התנהגותיים ופסיכולוגיים בדמנציה.",
-        url: "https://manegment-bpsd.vercel.app/",
-        keywords: ["BPSD", "DICE", "דמנציה", "גריאטריה", "תומך החלטות", "רויטל"]
       },
       {
         id: "shoshana-smartnurse",
