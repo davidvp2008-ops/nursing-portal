@@ -153,7 +153,7 @@ const CATEGORIES = [
     id: "community",
     name: "קהילה",
     tagline: "טריאז׳, פצעים וסוכרת",
-    description: "התחום הרחב ביותר במניפה: חיסונים בקהילה, טריאז׳, טיפול בפצעים, סוכרת, גיהות תעסוקתית וסימולציות VR.",
+    description: "התחום הרחב ביותר במניפה: חיסונים בקהילה, טריאז׳, טיפול בפצעים, סוכרת וסימולציות במציאות מדומה.",
     accent: "#35C6E8",
     angle: -13.5,
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -205,15 +205,6 @@ const CATEGORIES = [
         description: "סימולטור ולומדה מקצועית לאחיות להערכה, אבחון וטיפול מתקדם בפצעים.",
         url: "https://wound-room-simulator.vercel.app/",
         keywords: ["פצעים", "חדר הפצעים", "סימולטור", "לומדה", "למא"]
-      },
-      {
-        id: "michal-occupational",
-        title: "תקנות הפיקוח הרפואי בגיהות תעסוקתית",
-        creator: "מיכל קליין",
-        type: "רגולציה ובריאות תעסוקתית",
-        description: "מדריך מקוון ונוח לתקנות והנחיות הפיקוח הרפואי בתחום הגיהות התעסוקתית.",
-        url: "https://pikuchim-rofim.vercel.app/",
-        keywords: ["גיהות", "תעסוקתית", "תקנות", "פיקוח רפואי", "מיכל"]
       },
       {
         id: "svetlana-diabetes",
